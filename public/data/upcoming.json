@@ -1,28 +1,5 @@
 [
   {
-    "id": 560662,
-    "date": "2026-12-03T20:00:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2021,
-      "name": "Premier League",
-      "logo": "https://crests.football-data.org/PL.png",
-      "country": "England"
-    },
-    "home": {
-      "id": 73,
-      "name": "Tottenham Hotspur FC",
-      "logo": "https://crests.football-data.org/73.png"
-    },
-    "away": {
-      "id": 63,
-      "name": "Fulham FC",
-      "logo": "https://crests.football-data.org/63.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
     "id": 558812,
     "date": "2026-12-04T19:00:00Z",
     "status": "NS",
@@ -11771,6 +11748,75 @@
       "id": 5533,
       "name": "Gil Vicente FC",
       "logo": "https://crests.football-data.org/5533.png"
+    },
+    "homeGoals": null,
+    "awayGoals": null
+  },
+  {
+    "id": 567410,
+    "date": "2027-01-18T18:45:00Z",
+    "status": "NS",
+    "competition": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "country": "Portugal"
+    },
+    "home": {
+      "id": 5531,
+      "name": "FC Famalicão",
+      "logo": "https://crests.football-data.org/5531.png"
+    },
+    "away": {
+      "id": 582,
+      "name": "GD Estoril Praia",
+      "logo": "https://crests.football-data.org/582.png"
+    },
+    "homeGoals": null,
+    "awayGoals": null
+  },
+  {
+    "id": 560745,
+    "date": "2027-01-18T20:00:00Z",
+    "status": "NS",
+    "competition": {
+      "id": 2021,
+      "name": "Premier League",
+      "logo": "https://crests.football-data.org/PL.png",
+      "country": "England"
+    },
+    "home": {
+      "id": 402,
+      "name": "Brentford FC",
+      "logo": "https://crests.football-data.org/402.png"
+    },
+    "away": {
+      "id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "logo": "https://crests.football-data.org/397.png"
+    },
+    "homeGoals": null,
+    "awayGoals": null
+  },
+  {
+    "id": 567418,
+    "date": "2027-01-18T20:45:00Z",
+    "status": "NS",
+    "competition": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "country": "Portugal"
+    },
+    "home": {
+      "id": 712,
+      "name": "FC Arouca",
+      "logo": "https://crests.football-data.org/712.png"
+    },
+    "away": {
+      "id": 5543,
+      "name": "Vitória SC",
+      "logo": "https://crests.football-data.org/5543.png"
     },
     "homeGoals": null,
     "awayGoals": null
