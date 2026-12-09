@@ -1,5 +1,51 @@
 [
   {
+    "id": 575422,
+    "date": "2026-12-09T17:45:00Z",
+    "status": "FT",
+    "competition": {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "logo": "https://crests.football-data.org/CL.png",
+      "country": "Europe"
+    },
+    "home": {
+      "id": 90,
+      "name": "Real Betis Balompié",
+      "logo": "https://crests.football-data.org/90.png"
+    },
+    "away": {
+      "id": 7397,
+      "name": "Como 1907",
+      "logo": "https://crests.football-data.org/7397.png"
+    },
+    "homeGoals": 0,
+    "awayGoals": 0
+  },
+  {
+    "id": 575423,
+    "date": "2026-12-09T17:45:00Z",
+    "status": "FT",
+    "competition": {
+      "id": 2001,
+      "name": "UEFA Champions League",
+      "logo": "https://crests.football-data.org/CL.png",
+      "country": "Europe"
+    },
+    "home": {
+      "id": 7509,
+      "name": "ŠK Slovan Bratislava",
+      "logo": "https://crests.football-data.org/7509.png"
+    },
+    "away": {
+      "id": 1887,
+      "name": "FK Shakhtar Donetsk",
+      "logo": "https://crests.football-data.org/1887.png"
+    },
+    "homeGoals": 0,
+    "awayGoals": 3
+  },
+  {
     "id": 561989,
     "date": "2026-12-08T20:00:00Z",
     "status": "FT",
