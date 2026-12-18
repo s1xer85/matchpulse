@@ -1,28 +1,5 @@
 [
   {
-    "id": 558482,
-    "date": "2026-12-18T17:30:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2019,
-      "name": "Serie A",
-      "logo": "https://crests.football-data.org/c111.png",
-      "country": "Italy"
-    },
-    "home": {
-      "id": 470,
-      "name": "Frosinone Calcio",
-      "logo": "https://crests.football-data.org/470.png"
-    },
-    "away": {
-      "id": 110,
-      "name": "SS Lazio",
-      "logo": "https://crests.football-data.org/110.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
     "id": 558794,
     "date": "2026-12-18T19:00:00Z",
     "status": "NS",
@@ -41,75 +18,6 @@
       "id": 672,
       "name": "Willem II Tilburg",
       "logo": "https://crests.football-data.org/672.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
-    "id": 565894,
-    "date": "2026-12-18T19:30:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2002,
-      "name": "Bundesliga",
-      "logo": "https://crests.football-data.org/BL1.png",
-      "country": "Germany"
-    },
-    "home": {
-      "id": 5,
-      "name": "FC Bayern München",
-      "logo": "https://crests.football-data.org/5.png"
-    },
-    "away": {
-      "id": 12,
-      "name": "SV Werder Bremen",
-      "logo": "https://crests.football-data.org/12.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
-    "id": 558486,
-    "date": "2026-12-18T19:45:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2019,
-      "name": "Serie A",
-      "logo": "https://crests.football-data.org/c111.png",
-      "country": "Italy"
-    },
-    "home": {
-      "id": 5890,
-      "name": "US Lecce",
-      "logo": "https://crests.football-data.org/5890.png"
-    },
-    "away": {
-      "id": 108,
-      "name": "FC Internazionale Milano",
-      "logo": "https://crests.football-data.org/108.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
-    "id": 562021,
-    "date": "2026-12-18T20:00:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2016,
-      "name": "Championship",
-      "logo": "https://crests.football-data.org/ELC.png",
-      "country": "England"
-    },
-    "home": {
-      "id": 74,
-      "name": "West Bromwich Albion FC",
-      "logo": "https://crests.football-data.org/74.png"
-    },
-    "away": {
-      "id": 356,
-      "name": "Sheffield United FC",
-      "logo": "https://crests.football-data.org/356.png"
     },
     "homeGoals": null,
     "awayGoals": null
