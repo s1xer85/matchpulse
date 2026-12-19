@@ -1,28 +1,5 @@
 [
   {
-    "id": 558794,
-    "date": "2026-12-18T19:00:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2003,
-      "name": "Eredivisie",
-      "logo": "https://crests.football-data.org/ED.png",
-      "country": "Netherlands"
-    },
-    "home": {
-      "id": 1912,
-      "name": "Telstar 1963",
-      "logo": "https://crests.football-data.org/1912.png"
-    },
-    "away": {
-      "id": 672,
-      "name": "Willem II Tilburg",
-      "logo": "https://crests.football-data.org/672.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
     "id": 560695,
     "date": "2026-12-19T12:30:00Z",
     "status": "NS",
@@ -5681,29 +5658,6 @@
     "awayGoals": null
   },
   {
-    "id": 558778,
-    "date": "2027-01-15T19:00:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2003,
-      "name": "Eredivisie",
-      "logo": "https://crests.football-data.org/ED.png",
-      "country": "Netherlands"
-    },
-    "home": {
-      "id": 673,
-      "name": "SC Heerenveen",
-      "logo": "https://crests.football-data.org/673.png"
-    },
-    "away": {
-      "id": 6806,
-      "name": "Sparta Rotterdam",
-      "logo": "https://crests.football-data.org/6806.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
     "id": 565925,
     "date": "2027-01-15T19:30:00Z",
     "status": "NS",
@@ -6504,6 +6458,29 @@
       "id": 675,
       "name": "Feyenoord Rotterdam",
       "logo": "https://crests.football-data.org/675.png"
+    },
+    "homeGoals": null,
+    "awayGoals": null
+  },
+  {
+    "id": 558778,
+    "date": "2027-01-16T19:00:00Z",
+    "status": "NS",
+    "competition": {
+      "id": 2003,
+      "name": "Eredivisie",
+      "logo": "https://crests.football-data.org/ED.png",
+      "country": "Netherlands"
+    },
+    "home": {
+      "id": 673,
+      "name": "SC Heerenveen",
+      "logo": "https://crests.football-data.org/673.png"
+    },
+    "away": {
+      "id": 6806,
+      "name": "Sparta Rotterdam",
+      "logo": "https://crests.football-data.org/6806.png"
     },
     "homeGoals": null,
     "awayGoals": null
