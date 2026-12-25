@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T22:41:55.699Z",
+  "generatedAt": "2026-12-25T13:29:04.415Z",
   "source": "football-data.org",
-  "fixtureCount": 605,
+  "fixtureCount": 600,
   "windowDaysBack": 10,
   "windowDaysForward": 45
 }
