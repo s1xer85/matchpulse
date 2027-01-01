@@ -1,28 +1,5 @@
 [
   {
-    "id": 562059,
-    "date": "2027-01-01T12:30:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2016,
-      "name": "Championship",
-      "logo": "https://crests.football-data.org/ELC.png",
-      "country": "England"
-    },
-    "home": {
-      "id": 384,
-      "name": "Millwall FC",
-      "logo": "https://crests.football-data.org/384.png"
-    },
-    "away": {
-      "id": 76,
-      "name": "Wolverhampton Wanderers FC",
-      "logo": "https://crests.football-data.org/76.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
     "id": 562049,
     "date": "2027-01-01T15:00:00Z",
     "status": "NS",
@@ -6302,29 +6279,6 @@
     "awayGoals": null
   },
   {
-    "id": 567423,
-    "date": "2027-01-24T00:00:00Z",
-    "status": "NS",
-    "competition": {
-      "id": 2017,
-      "name": "Primeira Liga",
-      "logo": "https://crests.football-data.org/PPL.png",
-      "country": "Portugal"
-    },
-    "home": {
-      "id": 1903,
-      "name": "Sport Lisboa e Benfica",
-      "logo": "https://crests.football-data.org/1903.png"
-    },
-    "away": {
-      "id": 6618,
-      "name": "Casa Pia AC",
-      "logo": "https://crests.football-data.org/6618.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
     "id": 558773,
     "date": "2027-01-24T11:15:00Z",
     "status": "NS",
@@ -6918,6 +6872,29 @@
       "id": 61,
       "name": "Chelsea FC",
       "logo": "https://crests.football-data.org/61.png"
+    },
+    "homeGoals": null,
+    "awayGoals": null
+  },
+  {
+    "id": 567423,
+    "date": "2027-01-25T20:15:00Z",
+    "status": "NS",
+    "competition": {
+      "id": 2017,
+      "name": "Primeira Liga",
+      "logo": "https://crests.football-data.org/PPL.png",
+      "country": "Portugal"
+    },
+    "home": {
+      "id": 1903,
+      "name": "Sport Lisboa e Benfica",
+      "logo": "https://crests.football-data.org/1903.png"
+    },
+    "away": {
+      "id": 6618,
+      "name": "Casa Pia AC",
+      "logo": "https://crests.football-data.org/6618.png"
     },
     "homeGoals": null,
     "awayGoals": null
