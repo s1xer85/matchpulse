@@ -231,13 +231,6 @@
     "isNational": false
   },
   {
-    "id": 1770,
-    "name": "Botafogo FR",
-    "logo": "https://crests.football-data.org/1770.png",
-    "country": "Brazil",
-    "isNational": false
-  },
-  {
     "id": 764,
     "name": "Brazil",
     "logo": "https://crests.football-data.org/764.svg",
@@ -350,13 +343,6 @@
     "isNational": false
   },
   {
-    "id": 1772,
-    "name": "Chapecoense AF",
-    "logo": "https://crests.football-data.org/1772_large.png",
-    "country": "Brazil",
-    "isNational": false
-  },
-  {
     "id": 348,
     "name": "Charlton Athletic FC",
     "logo": "https://crests.football-data.org/348.png",
@@ -382,13 +368,6 @@
     "name": "Club Brugge KV",
     "logo": "https://crests.football-data.org/851.png",
     "country": "Belgium",
-    "isNational": false
-  },
-  {
-    "id": 4287,
-    "name": "Clube do Remo",
-    "logo": "https://crests.football-data.org/4287.png",
-    "country": "Brazil",
     "isNational": false
   },
   {
@@ -507,6 +486,13 @@
     "id": 1777,
     "name": "EC Bahia",
     "logo": "https://crests.football-data.org/1777.png",
+    "country": "Brazil",
+    "isNational": false
+  },
+  {
+    "id": 4245,
+    "name": "EC Juventude",
+    "logo": "https://crests.football-data.org/4245_large.png",
     "country": "Brazil",
     "isNational": false
   },
@@ -693,6 +679,13 @@
     "isNational": false
   },
   {
+    "id": 3984,
+    "name": "Fortaleza EC",
+    "logo": "https://crests.football-data.org/3984.png",
+    "country": "Brazil",
+    "isNational": false
+  },
+  {
     "id": 1920,
     "name": "Fortuna Sittard",
     "logo": "https://crests.football-data.org/1920.png",
@@ -787,6 +780,13 @@
     "id": 1767,
     "name": "Grêmio FBPA",
     "logo": "https://crests.football-data.org/1767.png",
+    "country": "Brazil",
+    "isNational": false
+  },
+  {
+    "id": 4358,
+    "name": "Grêmio Novorizontino",
+    "logo": "https://crests.football-data.org/4358.png",
     "country": "Brazil",
     "isNational": false
   },
@@ -1323,13 +1323,6 @@
     "isNational": false
   },
   {
-    "id": 6684,
-    "name": "SC Internacional",
-    "logo": "https://crests.football-data.org/6684.png",
-    "country": "Brazil",
-    "isNational": false
-  },
-  {
     "id": 29,
     "name": "SC Paderborn 07",
     "logo": "https://crests.football-data.org/29.png",
@@ -1663,6 +1656,13 @@
     "name": "Viking FK",
     "logo": "https://crests.football-data.org/5720.png",
     "country": "Norway",
+    "isNational": false
+  },
+  {
+    "id": 4000,
+    "name": "Vila Nova FC",
+    "logo": "https://crests.football-data.org/4000.png",
+    "country": "Brazil",
     "isNational": false
   },
   {
